@@ -9,7 +9,7 @@ description = "Reproducible cryptography and password security learning labs"
 readme = "README.md"
 requires-python = ">=3.11"
 license = "MIT"
-dependencies = ["cryptography>=46,<51", "argon2-cffi>=25.1,<26", "psutil>=7,<8"]
+dependencies = ["cryptography>=46,<52", "argon2-cffi>=25.1,<26", "psutil>=7,<8"]
 
 [project.optional-dependencies]
 dev = [
